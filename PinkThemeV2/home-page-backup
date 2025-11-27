@@ -1,0 +1,367 @@
+<?php 
+/*
+Template Name: Home Page
+*/
+get_header();?>
+<!-- HERO -->
+
+
+<!-- ABOUT -->
+<section class="about-section-cute py-5">
+    <div class="container">
+
+        <!-- TITLE AREA -->
+        <div class="text-center mb-5 position-relative">
+            <h2 class="about-title-cute fw-bold">ABOUT</h2>
+
+            <div class="about-script-cute position-relative d-inline-block">
+                the Podcast
+                <span class="script-highlight"></span>
+            </div>
+        </div>
+
+        <!-- INTRO PARAGRAPH -->
+        <p class="about-intro-cute text-center mx-auto mb-5">
+            Found-Her is all about educating and inspiring young women to start their own 
+            businesses, so they can become the next generation of entrepreneurs.
+        </p>
+
+        <!-- TWO COLUMN CONTENT WITH SCRAPBOOK BLOCKS -->
+        <div class="row about-columns-cute mx-auto">
+
+            <div class="col-md-6 mb-4">
+                <div class="cute-block">
+                    <p>
+                        On Found-Her, I discuss what goes into starting a business as simplistically
+                        as I can, so it is easy for our audience to understand and retain information.
+                        Every topic is related to an example product or business, which gives a clearer
+                        understanding of the importance of each step.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 mb-4">
+                <div class="cute-block">
+                    <p>
+                        Currently, the majority of business podcasts and videos are hosted by men,
+                        which can make a young girl feel as if she does not have what it takes to
+                        be an entrepreneur. Here, we believe that young women should be able to see
+                        themselves represented in the business conversation.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- MEET THE HOST -->
+<section class="meet-section-genz py-5">
+    <div class="container">
+
+        <!-- TITLE -->
+        <div class="text-center mb-5 position-relative">
+            <h2 class="meet-title fw-bold">MEET</h2>
+            <div class="meet-script">the Host</div>
+        </div>
+
+        <div class="row align-items-center">
+
+            <!-- PHOTO -->
+            <div class="col-md-4 text-center position-relative mb-4 mb-md-0">
+
+                <div class="host-polaroid">
+                    <img src="<?php echo bloginfo('template_url');?>/images/Cameron.avif" 
+                         class="img-fluid host-image">
+
+                    <!-- Decorative tape -->
+                    <span class="tape tape-top"></span>
+                    <span class="tape tape-side"></span>
+                </div>
+
+            </div>
+
+            <!-- TEXT -->
+            <div class="col-md-8">
+
+                <p class="host-intro fw-bold text-pink">
+                    Hi, I’m Cameron Hendrick! I’m 14 years old and a current freshman.
+                </p>
+
+                <p class="host-desc">
+                    I started Found-Her after noticing that there weren’t many females represented in 
+                    the entrepreneurial conversation. Business podcasts and videos, large companies, 
+                    and brands are mostly owned by men — but I know that there is a place in 
+                    entrepreneurship for women and young girls.<br><br>
+                    I hope that with Found-Her, young women can listen and be inspired to start 
+                    their own business.
+                </p>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="subscribe-section-cute py-5">
+    <div class="container text-center">
+
+        <h2 class="subscribe-title fw-bold display-4">SUBSCRIBE</h2>
+        <div class="subscribe-script mb-4">on all major platforms</div>
+
+        <div class="subscribe-icons d-flex justify-content-center gap-5 mt-4">
+            <i class="bi bi-spotify"></i>
+            <i class="bi bi-youtube"></i>
+            <i class="bi bi-apple"></i>
+            <i class="bi bi-instagram"></i>
+        </div>
+
+    </div>
+</section>
+
+
+
+
+<!-- FEATURED EPISODES (SCRAPBOOK STYLE) -->
+<section class="featured-section scrapbook-episodes py-5">
+
+    <div class="container">
+
+        <div class="episodes-wrapper-scrap">
+
+            <h2 class="fw-bold display-5 text-center scrapbook-title">FEATURED</h2>
+            <div class="script-text scrapbook-script text-center mb-5">Episodes</div>
+
+            <!-- EPISODE 1 -->
+            <div class="episode-card-scrap d-flex flex-column flex-md-row align-items-start mb-5">
+
+                <div class="episode-polaroid">
+                    <img src="<?php echo bloginfo('template_url');?>/images/female-placeholder.jpg" class="episode-img-polaroid">
+                    <span class="scrap-tape tape-1"></span>
+                    <span class="scrap-tape tape-2"></span>
+                </div>
+
+                <div class="episode-content-scrap">
+                    <p class="ep-number-scrap">EPISODE #1</p>
+                    <h3 class="ep-title-scrap fw-bold">Podcast Episode Title</h3>
+                    <p class="ep-desc-scrap">
+                        This is a short blurb of the podcast, likely about 1–2 sentences but at max 2 lines.
+                        If this exceeds 2 lines, it’ll be truncated like s...
+                    </p>
+                    <a href="#" class="read-more-scrap">read more</a>
+
+                    <div class="scrap-bottom d-flex align-items-center gap-4 flex-wrap mt-4">
+                        <button class="btn btn-ep-listen-scrap">LISTEN NOW</button>
+                        <div class="scrap-social-icons d-flex gap-3">
+                            <i class="bi bi-spotify"></i>
+                            <i class="bi bi-youtube"></i>
+                            <i class="bi bi-tiktok"></i>
+                            <i class="bi bi-instagram"></i>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- EPISODE 2 -->
+            <div class="episode-card-scrap d-flex flex-column flex-md-row align-items-start mb-5">
+
+                <div class="episode-polaroid">
+                    <img src="<?php echo bloginfo('template_url');?>/images/female-placeholder.jpg" class="episode-img-polaroid">
+                    <span class="scrap-tape tape-1"></span>
+                    <span class="scrap-tape tape-2"></span>
+                </div>
+
+                <div class="episode-content-scrap">
+                    <p class="ep-number-scrap">EPISODE #2</p>
+                    <h3 class="ep-title-scrap fw-bold">Another Podcast Episode</h3>
+                    <p class="ep-desc-scrap">
+                        This episode dives deeper into inspiring stories from young founders and entrepreneurs.
+                    </p>
+                    <a href="#" class="read-more-scrap">read more</a>
+
+                    <div class="scrap-bottom d-flex align-items-center gap-4 flex-wrap mt-4">
+                        <button class="btn btn-ep-listen-scrap">LISTEN NOW</button>
+                        <div class="scrap-social-icons d-flex gap-3">
+                            <i class="bi bi-spotify"></i>
+                            <i class="bi bi-youtube"></i>
+                            <i class="bi bi-tiktok"></i>
+                            <i class="bi bi-instagram"></i>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- EPISODE 3 -->
+            <div class="episode-card-scrap d-flex flex-column flex-md-row align-items-start">
+
+                <div class="episode-polaroid">
+                    <img src="<?php echo bloginfo('template_url');?>/images/female-placeholder.jpg" class="episode-img-polaroid">
+                    <span class="scrap-tape tape-1"></span>
+                    <span class="scrap-tape tape-2"></span>
+                </div>
+
+                <div class="episode-content-scrap">
+                    <p class="ep-number-scrap">EPISODE #3</p>
+                    <h3 class="ep-title-scrap fw-bold">Special Guest Interview</h3>
+                    <p class="ep-desc-scrap">
+                        A conversation full of insights, motivation, and real-life experiences from an inspiring guest.
+                    </p>
+                    <a href="#" class="read-more-scrap">read more</a>
+
+                    <div class="scrap-bottom d-flex align-items-center gap-4 flex-wrap mt-4">
+                        <button class="btn btn-ep-listen-scrap">LISTEN NOW</button>
+                        <div class="scrap-social-icons d-flex gap-3">
+                            <i class="bi bi-spotify"></i>
+                            <i class="bi bi-youtube"></i>
+                            <i class="bi bi-tiktok"></i>
+                            <i class="bi bi-instagram"></i>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- QUOTE SLIDER -->
+<section class="quote-section py-5">
+    <div class="container">
+
+        <div id="quoteCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+            
+            <div class="carousel-inner">
+
+                <!-- SLIDE 1 -->
+                <div class="carousel-item active">
+                    <div class="quote-card row align-items-center">
+                        <div class="col-md-6">
+                            <img src="images/Cameron.avif" class="img-fluid rounded quote-img">
+                        </div>
+                        <div class="col-md-6 text-white">
+                            <p class="fw-semibold quote-text">
+                                “Every woman’s success should be an inspiration to another...”
+                            </p>
+                            <div class="fw-bold fs-3 text-end">— SERENA</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SLIDE 2 -->
+                <div class="carousel-item">
+                    <div class="quote-card row align-items-center">
+                        <div class="col-md-6">
+                            <img src="images/Host.jpg" class="img-fluid rounded quote-img">
+                        </div>
+                        <div class="col-md-6 text-white">
+                            <p class="fw-semibold quote-text">
+                                “Your voice matters. Your story matters. Start now.”
+                            </p>
+                            <div class="fw-bold fs-3 text-end">— CAMERON</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SLIDE 3 -->
+                <div class="carousel-item">
+                    <div class="quote-card row align-items-center">
+                        <div class="col-md-6">
+                            <img src="images/guest3.jpg" class="img-fluid rounded quote-img">
+                        </div>
+                        <div class="col-md-6 text-white">
+                            <p class="fw-semibold quote-text">
+                                “If you can't find your role model—become one.”
+                            </p>
+                            <div class="fw-bold fs-3 text-end">— GUEST NAME</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#quoteCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#quoteCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- JOIN FORM -->
+<section class="join-section py-5">
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <!-- LEFT SIDE -->
+            <div class="col-md-6 mb-4 mb-md-0">
+                <h2 class="fw-bold display-6 text-pink">JOIN</h2>
+                <div class="script-text mb-2">the Community</div>
+
+                <p class="join-desc">
+                    Stay updated, receive free resources, and get bonus content by subscribing
+                    to our newsletter! All you have to do is enter your email.
+                </p>
+            </div>
+
+            <!-- RIGHT SIDE (FORM) -->
+            <div class="col-md-6">
+                <form class="join-form p-4 shadow-lg">
+
+                    <div class="mb-3">
+                        <label class="join-label">FIRST NAME*</label>
+                        <input type="text" class="form-control join-input">
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="join-label">EMAIL*</label>
+                        <input type="email" class="form-control join-input">
+                    </div>
+
+                    <button class="btn join-btn w-100">JOIN →</button>
+
+                </form>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- FINAL LISTEN SECTION — Scrapbook Pink + Black -->
+<section class="listen-section scrapbook-listen py-5">
+  <div class="container text-center">
+
+    <h2 class="listen-title display-4 fw-bold">LISTEN</h2>
+    <div class="listen-subtitle script-text mb-2">Now</div>
+
+    <p class="listen-desc mb-4 text-white">
+      Subscribe to <strong>Found-Her</strong> on your favorite platform — we’re available on 
+      <span class="text-pink">Spotify</span>, <span class="text-pink">YouTube</span>, <span class="text-pink">TikTok</span>, and <span class="text-pink">Instagram</span>.
+    </p>
+
+    <div class="listen-icons d-flex justify-content-center gap-4 fs-1">
+      <i class="bi bi-spotify"></i>
+      <i class="bi bi-youtube"></i>
+      <i class="bi bi-tiktok"></i>
+      <i class="bi bi-instagram"></i>
+    </div>
+
+  </div>
+</section>
+
+
+
+<?php get_footer();?>
